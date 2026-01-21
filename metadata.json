@@ -1,0 +1,5 @@
+{
+  "name": "SmartLoan AI",
+  "description": "An AI-powered loan eligibility adviser that analyzes financial health, predicts approval chances, and provides personalized improvement tips.",
+  "requestFramePermissions": []
+}
